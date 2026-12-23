@@ -26,11 +26,11 @@
 ## 📚 Last books I've read
 
 <!--START_SECTION:books-->
+* [Breaking Through: My Life in Science by Katalin Kariko](https://brainfck.org/book/breaking-through-my-life-in-science-by-katalin-kariko/)
 * [Leaders Eat Last](https://brainfck.org/book/leaders-eat-last/)
 * [Meditations](https://brainfck.org/book/meditations/)
 * [88 Names](https://brainfck.org/book/88-names/)
 * [Fundamentals of Software Architecture](https://brainfck.org/book/fundamentals-of-software-architecture/)
-* [26 Marathons](https://brainfck.org/book/26-marathons/)
 <!--END_SECTION:books-->
 
 ---
